@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-16",
+  "strategy": "History-preserving subtree imports; source files unchanged",
+  "sources": [
+    {
+      "repository": "Mohammadmsh84/Eco-HW01-Economic-Incentives",
+      "branch": "main",
+      "commit": "495a50861b7a29d3dd8d4abaf61a406c5ee8f507",
+      "tree": "2452f753cacfa3f0eda4c207c74fe5621bba8537",
+      "directory": "Eco-HW01-Economic-Incentives",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9537ed9ddbe01f311c4ffdac49b5a449a23a802e"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a85ef9cd41f2a77677879da527c8df036828ae05"
+        },
+        "assignment-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e3971eb3c467a2dfe9794f97b88180ba92afe5af"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "02b6027a0812dfa59a8a0fba20954064eccb8b5e"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4db68cef24d9a74f0635deebf62363fd775c5f99"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "11aea8f62878a4e528ee8331a6ade0a142dc06f6"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "20f646fb95765b5a228365fa98ba7e60e5c198bf"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "07dc461d39dbceb0e610a69364902a7b019be224"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "95d853ca694b93dc6f51c90f80a1be24d5fbcb5f"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW02-Supply-and-Demand",
+      "branch": "main",
+      "commit": "3152784b7f8560ca0de3048eeeab40723c65c40f",
+      "tree": "9235c014703b76c09a0c2903626d0dbf2a294544",
+      "directory": "Eco-HW02-Supply-and-Demand",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "03c9988600c1984c1604537f5f53bffc5056ed0a"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3f92d9417f265282a9eab669733daa54929399ee"
+        },
+        "assignment-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "61a27cf2087bfa94d0976c88d544f6455aa75f00"
+        },
+        "assignment-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "45ee4d6dfa97e66e5920d680cd47377c8f09ffc1"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7ffd787e85828d440642016557aeedf812e4dab7"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2770cbcbbf7591f04f149ea5fa0e4485ae9b62b1"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c2be3b7ea662f89b6257314a5b6dee8a0be4d005"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cf7fd7e2c4996264f25b75945fcf01cdc3a9d147"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "60947d90cea2fdfca25866b22446ba70dc85f3f4"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d82ec5e59e697d509d16b123d38bb122a5b4cbe5"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW03-Elasticity-and-Policy",
+      "branch": "main",
+      "commit": "fb07a397bc2091f5be7f48a6e3cb6d450c34fc35",
+      "tree": "6363e0ce4b02788287f565c193ed17de2e5d4545",
+      "directory": "Eco-HW03-Elasticity-and-Policy",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "085ab0b9d43fd2206377b9756a391568b4bf2075"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5980da48ce77843552b65e06ee3ad31aa8937b8e"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f68247970293f5459af4742d15cb4cf79ee77b22"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7afd374f0cb68f88e4eaf91d440a82ebacafb555"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3e2431d68d6279118222c1b56b71560dc2af11c5"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "89d01f95a9366e4062c85d4b7191f77aceeacab2"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "fbd6cc0665577cacbbaeda75c91208eb008132f3"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "924658610a0c64735fd22a17fed30c8d09707f02"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ef075ef7a815a3bd21af9a968816fd0a8bbc9eb0"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0e1b65742dda498d96128422989d47a552dd829a"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW04-Surplus-and-Trade",
+      "branch": "main",
+      "commit": "843c2dadadb6a7dc0601e43a142d75a827c283a6",
+      "tree": "b177afbd8fe2e4279f7eacd1292cc97b49d0ff7c",
+      "directory": "Eco-HW04-Surplus-and-Trade",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "617ade98008df991152636e224e7d01c72a1a26c"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8aaf8850f5b9f091f5a274c6c99ac6625ea95707"
+        },
+        "assignment-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "211b83d9db82ffa18e7d66154bd4d8f711bf5f17"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c67b017b576fbac84fac13addd501c635d4fd642"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4f5f3bd0c690f7903d93f133671aacfc1fd9e520"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "752e1201b6517ffcf68648df9e4067597e0a6708"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ae05279705043e562781347fc52e0b15d7cc934a"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "49c85b9c0e40a12240a6364c4165a3be451d91fd"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "65dfb70beb4b17015532c08626926cd3ab220d7d"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "502764c933d3e925c580f6266be0e5dccee98773"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ad797ddcc9bc6700df40ddae321995abe9a6ffde"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW05-Market-Interventions",
+      "branch": "main",
+      "commit": "c4571b58e86a28d1a210e2250702c58bfa338453",
+      "tree": "7cad31e16bbfaec47779cee5931c0491b24d5a94",
+      "directory": "Eco-HW05-Market-Interventions",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d4c3815398bbe57507769d5a33f33cbad35ac029"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3c7399371eb23ba76b342beb5bf840be108acd4a"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "da9c71ee025c1556da859bfccb52ffe9f932431e"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a539f9ca238dc6457439acab4e2fa9438aa8ba8e"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "722778a6663ff0cdc9a516c918bfed9315d196a2"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b3a4befd904781245551ffbf4e28c3d6e5bff669"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0c91dba2845ac3736a0e445e9a2c8c69d8fbe816"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "db307f92c32784579d264512bbe1e50cd8b92616"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9a9562890d27532793f8f5a4a9eb1b46690fa9b8"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW06-Firm-Production-and-Costs",
+      "branch": "main",
+      "commit": "bd53effc5e7e1cfcec6bf78ce98d0c0e5598c097",
+      "tree": "f642604907526d381e79ccf370940bec3d9133af",
+      "directory": "Eco-HW06-Firm-Production-and-Costs",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c00517dde3b5277ed6a6cb36abd0b90ec0806430"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "c4dfcd8bbfee8a26bf3833952d71785a40806aff"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ed1d0602af400d3d60637c0cbc0265d3c363d798"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b63e6717121d637dbf8c4be139aecdd4c96ddfbf"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "73582193efcfb763c8c7258c4472ccc4771ea202"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "dd625c3f259b05056dca11e499e7447f545fd2ee"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7ae5286e4d8aeb42f556cdc7b421dc0453069dbb"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "bc119848f8db7d2a58f40b99e23548522c83f934"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "41a976bfe3ddb12938de9d48a3f18d56c002a3bd"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e203f1ea4d665f187e93b7239629ef3049833fd4"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW07-GDP-and-CPI",
+      "branch": "main",
+      "commit": "10f38038dcddefc994bab7fe2214e5ade7b49a5b",
+      "tree": "5415321e82c48e74a9b56fafcceb34c6b0a787c6",
+      "directory": "Eco-HW07-GDP-and-CPI",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3cc5ecec3f8c400d3bf3d1fbb43b306fbe731518"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5d4698e9224646e6205b2c4da18bd7429afe79f1"
+        },
+        "assignment-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ad203254a71ce2ba3598ef9ec5dee6c8e3cfd87b"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9efdc3bfe07066a57d525447a9454ea992a4ebb7"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "90ef054658b9271eebc24b56f69df7ef6399b07f"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "33bd1e5c1353e735fbf6717f3893a1a7c6b65728"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b454d96e3eec5da281aaca3e1c52fd15cf218412"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4b3de10473b1d08550c81d511f1db9e3612fd73d"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f573101e362902fb66cf7e5fb2d7892f785aa32f"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6c93fb4a407ff0c3a5db101f5347dca13549ad74"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "89b37bb6ce40f47c1ff068f20b59cbf55fbe3d27"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a81f1496188102e46f8959b531f2bd724bb8dccf"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW08-Labor-Markets",
+      "branch": "main",
+      "commit": "3e2967d373fea8c49ad17c7a7dc5b1bc3784f452",
+      "tree": "7fa1c3edba0cd887fddfcb3e08dde1803f8d1ff9",
+      "directory": "Eco-HW08-Labor-Markets",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "94c58196611592e879c624aca1f02ca49ccd390d"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b2097942fbb281e4ae4cabe7604aa9dce10df06a"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "24ab69e2caae5d4e3d8972fa5ea19e793e577c3e"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "885a9538990dd97dd4833e4a6737bc905cc11a05"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "deef4c45fb501816e4983b5ca14857e248b90ca4"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7ce3f9d0483cc4e71097924f9eaaa9e84c8b8baa"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "763c1f3c8079a88e9066a1855e379b0585f94a53"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3f7f94a77780ccb51c806a4cc187aed0f8371b83"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "75ff0ec2326ba46bdfd22569651b34a7c91c3bd5"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7efd7b1867c4fc4bdebf6bb929348e10a1c3015c"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "241563fbc023a1d10ad76bffc25afe17d584dde0"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW09-Economic-Growth",
+      "branch": "main",
+      "commit": "6c402044e518ca9ceb53eb9c397ce59cf0905195",
+      "tree": "8b3a15ccc0dbb10c88698fbda4cfdd34501671de",
+      "directory": "Eco-HW09-Economic-Growth",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "08527d0e3f262f7d6817855166c8fd85afdb90c8"
+        },
+        "assignment-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ecb9d84cc3ae17ee63000cb71fc4017e1886d442"
+        },
+        "assignment-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f0d405fadf5d34eb3b0dad147838173909b20013"
+        },
+        "assignment-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "724cd7b00f811e723a0203751367c63bed39a010"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "debbc4edef1493ca2c2fe43fbf3bc4e5f76c6c9e"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e8d5182c204633049da42ff65c30412220f91414"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f38b78b67a92925dae37a1cc0fd53e1ceb5fce88"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "eb6007c23e337f6c9c8076a2ec5cdf5fcbfd3403"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a938cfc1f31956c2492b1664a9403dcde62b60e7"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e9229f2a6290e81152c5d12ed2c542a48a7bf2d4"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b42ec6a67dac1be63804a19ce936675416ad9951"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f51353815e0d7ee083dcfe79100e70e32ec87e8d"
+        },
+        "worked-solution.tex": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "69a4ca93fd76e6531f32ceecaabb7d73d667f448"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-HW10-Macroeconomic-Data",
+      "branch": "main",
+      "commit": "9123666e5fa7ae1ac8bd18cb350da4bae17543d2",
+      "tree": "67c3dee20f0ef253899d20d1b043158acc2eec73",
+      "directory": "Eco-HW10-Macroeconomic-Data",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "cb9ae394338a0b4e45c3b43763edd964d703ca4b"
+        },
+        "assignment.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "802bb7c0e98e24daf40289ba8f568d617ce51321"
+        },
+        "macroeconomic-workbook.xlsx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f45eb89f973bcdb0473e540bb0d23200f48f924b"
+        },
+        "solution-page-01.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b32d4df0cc39893c87b02fd73e44155cc5a2c9d1"
+        },
+        "solution-page-02.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4e65caf9a6f08d9fa35b01c32fe5cc0bb3127991"
+        },
+        "solution-page-03.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0aad0f854a8722fec541c2b0eb28d28735cbc319"
+        },
+        "solution-page-04.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "72100d8a26137a1fc50c0c8b2a78883c090a0d53"
+        },
+        "solution-page-05.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b784d514041bc411303d55551828feb359657ae2"
+        },
+        "solution-page-06.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "556b67d4a2ab37a94ce7dc987cb1f86f43c1d7d4"
+        },
+        "solution-page-07.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7940ed22369ab7852c65f4f6c27964772e3b702b"
+        },
+        "solution-page-08.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b328fe313cddf1f25101c666ef92e037cff68fb7"
+        },
+        "worked-solution.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6e82ebb3c5df618d2e40115cc861692a3fb5d865"
+        }
+      }
+    },
+    {
+      "repository": "Mohammadmsh84/Eco-Project-Policy-Debate",
+      "branch": "main",
+      "commit": "9b9bdae3447799aebaedbad95a4f567de36ae058",
+      "tree": "2864def45faa36e627b47f20d40f8a85245ea526",
+      "directory": "Eco-Project-Policy-Debate",
+      "files": {
+        "README.md": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7af5f10e2df0507a5091cfeed36d8a7e46b48141"
+        },
+        "debate-format.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "74cfa1f80c8b1c5d41f0bd45ccfb672509169f07"
+        },
+        "housing-crowding-out.png": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1487b23e0d04e888861e2184d94708cf7badef11"
+        },
+        "team-10-closing.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "28c2c555e40ed56acf54ce183bdd6fb14475251f"
+        },
+        "team-10-closing.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "127ce6433db5272a0561d9e3c7eb51f4565d04f6"
+        },
+        "team-10-defense.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "d5f63d677168a0ab9685f0fcda9913646c33d57e"
+        },
+        "team-10-defense.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "29e1ebdb4d2b6bd0fb8f7c0b8538840d525075a0"
+        },
+        "team-10-opening.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "eb80d514c55cdef82f8a7e856aa7093b2c2c59fe"
+        },
+        "team-10-opening.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "dcbdffc4bfc7ae4320857a1e23af6255843f0ad4"
+        },
+        "team-10-rebuttal.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "6cf7c1ebdd0c7d049e03eebddc3a04da81245592"
+        },
+        "team-10-rebuttal.pdf": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5ea8833c8d478bd86f4d4f05cf07a362af8bb004"
+        },
+        "team-47-defense.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7c5dddfd9b01867571e68ce542278eb95a779713"
+        },
+        "team-47-opening.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f3e593648a025f9cfa94db42abb57df85c478526"
+        },
+        "team-47-rebuttal.docx": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "faba4f53a74eefe007ac82a63eeae71705c07969"
+        },
+        "tournament-bracket.jpg": {
+          "mode": "100644",
+          "type": "blob",
+          "sha": "49a8e29278c705bc47d1ffd5b15a1d3f6853ebdd"
+        }
+      }
+    }
+  ]
+}
