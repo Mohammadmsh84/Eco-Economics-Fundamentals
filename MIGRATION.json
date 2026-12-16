@@ -54,7 +54,14 @@
           "type": "blob",
           "sha": "95d853ca694b93dc6f51c90f80a1be24d5fbcb5f"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "495a50861b7a29d3dd8d4abaf61a406c5ee8f507",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW02-Supply-and-Demand",
@@ -113,7 +120,14 @@
           "type": "blob",
           "sha": "d82ec5e59e697d509d16b123d38bb122a5b4cbe5"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "3152784b7f8560ca0de3048eeeab40723c65c40f",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW03-Elasticity-and-Policy",
@@ -172,7 +186,14 @@
           "type": "blob",
           "sha": "0e1b65742dda498d96128422989d47a552dd829a"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "fb07a397bc2091f5be7f48a6e3cb6d450c34fc35",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW04-Surplus-and-Trade",
@@ -236,7 +257,14 @@
           "type": "blob",
           "sha": "ad797ddcc9bc6700df40ddae321995abe9a6ffde"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "843c2dadadb6a7dc0601e43a142d75a827c283a6",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW05-Market-Interventions",
@@ -290,7 +318,14 @@
           "type": "blob",
           "sha": "9a9562890d27532793f8f5a4a9eb1b46690fa9b8"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "c4571b58e86a28d1a210e2250702c58bfa338453",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW06-Firm-Production-and-Costs",
@@ -349,7 +384,14 @@
           "type": "blob",
           "sha": "e203f1ea4d665f187e93b7239629ef3049833fd4"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "bd53effc5e7e1cfcec6bf78ce98d0c0e5598c097",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW07-GDP-and-CPI",
@@ -418,7 +460,14 @@
           "type": "blob",
           "sha": "a81f1496188102e46f8959b531f2bd724bb8dccf"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "10f38038dcddefc994bab7fe2214e5ade7b49a5b",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW08-Labor-Markets",
@@ -482,7 +531,14 @@
           "type": "blob",
           "sha": "241563fbc023a1d10ad76bffc25afe17d584dde0"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "3e2967d373fea8c49ad17c7a7dc5b1bc3784f452",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW09-Economic-Growth",
@@ -556,7 +612,14 @@
           "type": "blob",
           "sha": "69a4ca93fd76e6531f32ceecaabb7d73d667f448"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "6c402044e518ca9ceb53eb9c397ce59cf0905195",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-HW10-Macroeconomic-Data",
@@ -625,7 +688,14 @@
           "type": "blob",
           "sha": "6e82ebb3c5df618d2e40115cc861692a3fb5d865"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "9123666e5fa7ae1ac8bd18cb350da4bae17543d2",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     },
     {
       "repository": "Mohammadmsh84/Eco-Project-Policy-Debate",
@@ -709,7 +779,14 @@
           "type": "blob",
           "sha": "49a8e29278c705bc47d1ffd5b15a1d3f6853ebdd"
         }
-      }
+      },
+      "preserved_refs": [
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "9b9bdae3447799aebaedbad95a4f567de36ae058",
+          "target_ref": "refs/heads/main"
+        }
+      ]
     }
   ]
 }
